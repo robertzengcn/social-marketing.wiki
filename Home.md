@@ -1,1 +1,1 @@
-Welcome to the social-marketing wiki!
+Welcome to the social-marketing wiki! These pages are primarily intended for those who wish to contribute to the social-marketing  project by submitting bug reports, suggesting new features, building extensions, commenting on new ideas, or even by submitting pull requests.
