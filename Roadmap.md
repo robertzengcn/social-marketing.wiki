@@ -44,6 +44,10 @@ user can manage task in campaign
 # Proxy support
 - [x] Manage proxy in the program
 
+# Social Account Manage
+- [x] Manage social account in the program
+- [ ] The server encrypts the password, and the client should not directly display the password
+
 # Program Core
 ## UI:
 - [ ] Rewrite login page
