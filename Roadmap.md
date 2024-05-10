@@ -24,6 +24,7 @@ The program should able to download video
 
 # Search Enginer query support
 - [ ] Google
+- [ ] Bing
 
 # Yellow Page scraper
 - [ ] Yell
