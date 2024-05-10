@@ -38,6 +38,11 @@ user can manage task in campaign
 - [ ] Tiktok
 - [ ] Douyin
 
+# Proxy support
+- [x] Manage proxy in the program
+
 # Program Core
 UI:
 - [ ] Rewrite login page
+Extend:
+- [x] Enable to install and uninstall python modules
