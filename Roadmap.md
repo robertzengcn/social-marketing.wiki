@@ -25,6 +25,9 @@ The program should able to download video
 # Yellow Page scraper
 - [ ] Yell
 
+# Video subtitle extraction
+- [ ] Add whisper support
+
 # Campaign Support
 user can manage task in campaign
 - [x] Campain 
