@@ -38,3 +38,6 @@ user can manage task in campaign
 - [ ] Tiktok
 - [ ] Douyin
 
+# Program Core
+UI:
+- [ ] Rewrite login page
