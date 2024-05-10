@@ -4,7 +4,7 @@ Our roadmap typically looks out 12-18 months and we establish topics we want to 
 
 When we execute on our roadmap, we keep learning and our assessment of some of the topics listed changes. As a result, we may add or drop topics as we go. After around 12 months we come together to develop the next roadmap.
 
-`<html><body>
+`
 <!--StartFragment-->
 Mark | Description
 -- | --
@@ -15,5 +15,4 @@ check mark | work completed
 🔴 | missing link
 
 <!--EndFragment-->
-</body>
-</html>`
+`
