@@ -1,4 +1,4 @@
-# The social-marketing roadmap 2023/24
+# The social-marketing roadmap 2024
 
 Our roadmap typically looks out 12-18 months and we establish topics we want to work on. 
 
@@ -16,8 +16,17 @@ When we execute on our roadmap, we keep learning and our assessment of some of t
 # Video download support
 The program should able to download video
 - [ ] tiktok 
-- [ ] douyin
+- [ ] 🏃douyin
 - [ ] bilibili
 
 # Search Enginer query support
 - [ ] google
+
+# Yellow Page scraper
+- [ ] Yell
+
+# Campaign Support
+user can manage task in campaign
+- [x] Campain 
+- [x] Task
+
