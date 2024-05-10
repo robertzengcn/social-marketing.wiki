@@ -33,3 +33,8 @@ user can manage task in campaign
 - [x] Campain 
 - [x] Task
 
+# Video upload support
+- [ ] Youtube
+- [ ] Tiktok
+- [ ] Douyin
+
