@@ -15,12 +15,12 @@ When we execute on our roadmap, we keep learning and our assessment of some of t
 
 # Video download support
 The program should able to download video
-- [ ] tiktok 
-- [ ] 🏃douyin
-- [ ] bilibili
+- [ ] Tiktok 
+- [ ] 🏃Douyin
+- [ ] Bilibili
 
 # Search Enginer query support
-- [ ] google
+- [ ] Google
 
 # Yellow Page scraper
 - [ ] Yell
